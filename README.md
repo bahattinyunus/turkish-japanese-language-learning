@@ -373,6 +373,7 @@ python scripts/calisma_araci.py --deck kelimeler --sample 5
 | **Vurgu (Pitch)** | [OJAD](https://www.gavo.t.u-tokyo.ac.jp/ojad/) / [Forvo](https://forvo.com/languages/ja/) | Kelime ve fiil çekimlerinde doğal Tokyo perde vurgusu |
 | **Gramer** | [Tae Kim's Guide](https://guidetojapanese.org/learn/) / [IMABI](https://imabi.org/) | Yapısal ve mantık temelli dil bilgisi |
 | **Okuma** | [NHK News Web Easy](https://www3.nhk.or.jp/news/easy/) / [Tadoku](https://tadoku.org/japanese/free-books/) | Furigana destekli güncel haberler ve ücretsiz seviyeli kitaplar |
+| **Seviyeli Okuma & Araçlar** | [JLPT Read](https://jlptread.com/words/worksheet) | Reklamsız JLPT N5–N1 seviyeli hikayeler, ücretsiz girişsiz furigana dönüştürücü, PDF çalışma kağıdı ve KanjiVG çizim sırası |
 | **Tarayıcı Eklentisi** | [Yomitan](https://yomitan.wiki/) & [ASBPlayer](https://github.com/killergerbah/asbplayer) | Web ve videolarda tek tıkla sözlük + Anki kartı üretimi |
 | **Kültür & Felsefe** | *Bushido* (Nitobe Inazō) / *Gölgeye Övgü* (Tanizaki) | Japon ruhunu ve estetiğini anlamak için temel eserler |
 | **Tarih & Medeniyet** | *Âlem-i İslâm* (Abdürreşid İbrahim) / *Risale-i Nur Külliyatı* | Türk-Japon manevi temasını ve sosyolojik analizleri okumak için |
